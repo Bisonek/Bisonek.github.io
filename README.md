@@ -1,2 +1,7 @@
-# Bisonek.github.io
-Akademia Numeru 112 – Kapitan Ognik, Opole (bezpłatna strona edukacyjna)
+# Akademia Numeru 112 – Kapitan Ognik (Opole)
+
+Bezpłatna, publiczna strona edukacyjna o numerze alarmowym 112 dla dzieci, przedszkoli i OSP.
+
+Strona: https://bisonek.github.io/
+
+Autor: Rafał Bisowski, Opole. Tekst i ilustracje przygotowane z pomocą AI pod nadzorem merytorycznym autora.
